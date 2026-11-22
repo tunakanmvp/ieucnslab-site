@@ -565,3 +565,14 @@ body:has(.bg-stage) { background-image: none; }
 @media (max-width: 720px) {
   .fig-sag, .fig-sol { float: none; width: 70%; margin: 1.25rem auto; }
 }
+
+/* Team: collapsible groups */
+.people-group.people-fold { margin-bottom: 0; border-top: 1px solid var(--ink); }
+.people-group.people-fold:last-of-type { border-bottom: 1px solid var(--ink); margin-bottom: 3rem; }
+.people-fold > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: .8rem; padding: 1.1rem 0; }
+.people-fold > summary::-webkit-details-marker { display: none; }
+.people-fold > summary::after { content: "+"; margin-left: auto; font-size: var(--step-1); color: var(--accent-ink); line-height: 1; }
+.people-fold[open] > summary::after { content: "−"; }
+.people-fold > summary > .people-fold-title { margin: 0; padding: 0; border: 0; font-size: var(--step-1); }
+.people-fold > summary:hover .people-fold-title { color: var(--accent-ink); }
+.people-fold[open] > .people { padding-bottom: 1.5rem; }

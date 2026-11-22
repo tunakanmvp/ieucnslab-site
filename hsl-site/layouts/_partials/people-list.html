@@ -5,12 +5,17 @@
 {{ $personHeading := cond . "h4" "h3" }}
 {{ $people := where hugo.Data.people "draft" "ne" true }}
 {{ $allPubs := sort hugo.Data.publications "year" "desc" }}
-{{ range slice "lead" "researchers" "students" "alumni" }}
+{{ $collapsible := slice "faculty" "phd" "msc" "researchers" "students" "alumni" }}
+{{ range slice "lead" "faculty" "phd" "msc" "researchers" "students" "alumni" }}
   {{ $group := . }}
   {{ $members := where $people "group" $group }}
   {{ with $members }}
-  <section class="people-group">
+  {{ $fold := in $collapsible $group }}
+  {{ if $fold }}<details class="people-group people-fold">
+    <summary>{{ printf "<%s class=\"people-fold-title\">" $groupHeading | safeHTML }}{{ i18n $group }}{{ printf "</%s>" $groupHeading | safeHTML }}<span class="past-count">{{ len $members }}</span></summary>
+  {{ else }}<section class="people-group">
     {{ printf "<%s>" $groupHeading | safeHTML }}{{ i18n $group }}{{ printf "</%s>" $groupHeading | safeHTML }}
+  {{ end }}
     <ul class="people{{ if eq $group "lead" }} people-lead{{ end }}">
       {{ range . }}
       {{ $p := . }}
@@ -71,6 +76,6 @@
       </li>
       {{ end }}
     </ul>
-  </section>
+  {{ if $fold }}</details>{{ else }}</section>{{ end }}
   {{ end }}
 {{ end }}
