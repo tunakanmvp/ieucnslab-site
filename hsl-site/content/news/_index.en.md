@@ -4,11 +4,10 @@ description: News from Izmir University of Economics about our lab and team.
 ---
 ## Funding Calls And Research Announcements
 
-Last checked: **23 November 2026**
+Last checked: **1 December 2026**
 
 ### Open Calls
 
-- **TÜBİTAK TEYDEB 1507 and 1707.** The 1507 call supports R&D projects by Türkiye-based SMEs incorporated as capital companies. Organisation preregistration closes **23 November** and proposal submission closes **25 November 2026**. The 1707 call supports joint R&D projects by a customer organisation and an SME supplier. Organisation preregistration closes **25 November** and proposal submission closes **27 November 2026**. [Updated official schedule](https://tubitak.gov.tr/tr/duyuru/1507-kobi-ar-ge-baslangic-destek-programi-ve-1707-siparise-dayali-ar-ge-projeleri-icin-kobi-destekleme-programi-2026-yili-cagrilarinin-suresi-uzatildi) · [PRODİS](https://eteydeb.tubitak.gov.tr/)
 - **TÜBİTAK 2247-A and 2247-D.** For experienced and early-career researchers looking to build or develop a research team. Research experience and other eligibility criteria differ by programme. First-stage applications close **15 December 2026 at 17:30 (Türkiye time)**. [Official call and application link](https://tubitak.gov.tr/tr/duyuru/2247-ulusal-lider-arastirmacilar-programi-ve-2247-d-ulusal-genc-liderler-programi-2026-yili-cagrilari-acildi)
 - **TÜBİTAK–ARIS 2508.** For joint research teams from Türkiye and Slovenia. The call covers health and information and communication technologies, among other fields. The Türkiye submission deadline is **21 December 2026 at 23:59**, and e-signatures are due **28 December 2026 at 23:59** (Türkiye time). [Official call and application link](https://tubitak.gov.tr/tr/duyuru/2508-tubitak-slovenya-arastirma-ve-yenilik-ajansi-aris-ikili-birligi-programi-2026-yili-cagrisi-acildi)
 - **TÜBİTAK 2244 Industrial PhD Programme.** For doctoral training projects run jointly by universities and industry partners. Applications close **22 December 2026**. [Official call and application link](https://tubitak.gov.tr/tr/duyuru/2244-sanayi-doktora-programi-2026-yili-cagrisi-acildi-0)
@@ -27,11 +26,11 @@ Last checked: **23 November 2026**
 
 ### Events
 
-- **Horizon Europe Health Cluster.** Online brokerage event on **24–25 November 2026** and Health Cluster Info Day on **26 November 2026**. [Event and registration information](https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-guncel-cagrilar-ve-etkinlik-bilgileri)
 - **BRIDGE healthcare technology webinar.** A public online session on regulatory sandboxes for researchers, technology developers and health stakeholders takes place on **3 December 2026 from 11:30 to 13:00 (Türkiye time)**. [Programme and registration](https://bridge-ihi.eu/event/bridge-stakeholder-forum-demystifying-regulatory-sandboxes-in-healthcare/)
 - **EP PerMed Information Day.** An online session for research teams interested in the cell and gene therapy call takes place on **3 December 2026 from 17:00 to 19:00 (Türkiye time)**. [Programme and registration](https://www.eppermed.eu/funding-projects/calls/jtc2027/)
 - **IHI project impact masterclass.** An online session on long-term impact and sustainability for health research teams and project managers takes place on **3 December 2026 from 17:00 to 18:30 (Türkiye time)**. [Programme and registration](https://www.ihi.europa.eu/news-events/events/masterclass-projects-impact-smarter-strategies-long-term-impact)
 - **NanoDiagNCD matchmaking event.** A free online event for researchers, companies and other stakeholders building a call consortium takes place on **10 December 2026 from 11:30 to 13:30 (Türkiye time)**. [Programme and registration](https://era4health.eu/news/blogdetail.php?id=147)
+- **FutureFoodS 2026 national information seminar.** An online seminar in Turkish for researchers and other stakeholders planning to apply takes place on **11 December 2026 from 10:00 to 12:00 (Türkiye time)**. It covers the national and international application procedures. Registration is required. [Programme and registration](https://ufukavrupa.org.tr/tr/haberler/futurefoods-2026-cagrisi-ulusal-bilgilendirme-semineri-11-aralik-2026-cevrim-ici)
 - **IHI Call Days for calls 14 and 15.** Online sessions for health research organisations and industry partners interested in the upcoming calls take place on **18–26 January 2027**. [Session schedule and registration](https://www.ihi.europa.eu/news-events/events/ihi-call-days-calls-14-15)
 
 ### Invitation-Only Second Stages

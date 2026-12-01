@@ -5,11 +5,10 @@ description: İzmir Ekonomi Üniversitesi’nden laboratuvarımız ve ekibimizle
 ---
 ## Proje Çağrıları Ve Araştırma Duyuruları
 
-Son kontrol: **23 Kasım 2026**
+Son kontrol: **1 Aralık 2026**
 
 ### Açık Çağrılar
 
-- **TÜBİTAK TEYDEB 1507 ve 1707.** 1507, Türkiye’de yerleşik KOBİ ölçeğindeki sermaye şirketlerinin Ar-Ge projelerine açık. Kuruluş ön kaydı **23 Kasım**, proje gönderimi **25 Kasım 2026**. 1707, bir müşteri kuruluş ile tedarikçi KOBİ’nin ortak Ar-Ge projelerine açık. Kuruluş ön kaydı **25 Kasım**, proje gönderimi **27 Kasım 2026**. [Güncellenen resmî takvim](https://tubitak.gov.tr/tr/duyuru/1507-kobi-ar-ge-baslangic-destek-programi-ve-1707-siparise-dayali-ar-ge-projeleri-icin-kobi-destekleme-programi-2026-yili-cagrilarinin-suresi-uzatildi) · [PRODİS](https://eteydeb.tubitak.gov.tr/)
 - **TÜBİTAK 2247-A ve 2247-D.** Araştırma ekibi kurmak veya geliştirmek isteyen deneyimli ve kariyerinin başındaki araştırmacılar için. Programa göre araştırma deneyimi ve diğer uygunluk koşulları değişiyor. İlk aşama **15 Aralık 2026, 17.30 (Türkiye saati)** tarihinde kapanıyor. [Resmî çağrı ve başvuru bağlantısı](https://tubitak.gov.tr/tr/duyuru/2247-ulusal-lider-arastirmacilar-programi-ve-2247-d-ulusal-genc-liderler-programi-2026-yili-cagrilari-acildi)
 - **TÜBİTAK–ARIS 2508.** Türkiye ve Slovenya’dan ortak araştırma ekipleri için. Sağlık ile bilgi ve iletişim teknolojileri çağrı kapsamındaki alanlardan. Türkiye başvurusu **21 Aralık 2026, 23.59**, e-imza **28 Aralık 2026, 23.59** (Türkiye saati). [Resmî çağrı ve başvuru bağlantısı](https://tubitak.gov.tr/tr/duyuru/2508-tubitak-slovenya-arastirma-ve-yenilik-ajansi-aris-ikili-birligi-programi-2026-yili-cagrisi-acildi)
 - **TÜBİTAK 2244 Sanayi Doktora Programı.** Üniversite ve sanayi kuruluşlarının ortak doktora eğitimi projeleri için. Son başvuru **22 Aralık 2026**. [Resmî çağrı ve başvuru bağlantısı](https://tubitak.gov.tr/tr/duyuru/2244-sanayi-doktora-programi-2026-yili-cagrisi-acildi-0)
@@ -28,11 +27,11 @@ Son kontrol: **23 Kasım 2026**
 
 ### Etkinlikler
 
-- **Ufuk Avrupa Sağlık Kümesi.** Çevrim içi proje pazarı **24–25 Kasım 2026**, Sağlık Kümesi Bilgi Günü **26 Kasım 2026**. [Etkinlik ve kayıt bilgileri](https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-guncel-cagrilar-ve-etkinlik-bilgileri)
 - **BRIDGE sağlık teknolojileri semineri.** Araştırmacılar, teknoloji geliştiricileri ve sağlık paydaşları için mevzuata uyumda kontrollü deneme ortamlarını ele alan halka açık çevrim içi oturum **3 Aralık 2026, 11.30–13.00 (Türkiye saati)**. [Program ve kayıt](https://bridge-ihi.eu/event/bridge-stakeholder-forum-demystifying-regulatory-sandboxes-in-healthcare/)
 - **EP PerMed bilgi günü.** Hücre ve gen tedavisi çağrısıyla ilgilenen araştırma ekipleri için çevrim içi oturum **3 Aralık 2026, 17.00–19.00 (Türkiye saati)**. [Program ve kayıt](https://www.eppermed.eu/funding-projects/calls/jtc2027/)
 - **IHI proje etkisi eğitimi.** Sağlık araştırma ekipleri ve proje yöneticileri için uzun vadeli etki ve sürdürülebilirlik üzerine çevrim içi eğitim **3 Aralık 2026, 17.00–18.30 (Türkiye saati)**. [Program ve kayıt](https://www.ihi.europa.eu/news-events/events/masterclass-projects-impact-smarter-strategies-long-term-impact)
 - **NanoDiagNCD ortak bulma etkinliği.** Çağrıya konsorsiyum oluşturmak isteyen araştırmacılar, şirketler ve diğer paydaşlar için ücretsiz çevrim içi etkinlik **10 Aralık 2026, 11.30–13.30 (Türkiye saati)**. [Program ve kayıt](https://era4health.eu/news/blogdetail.php?id=147)
+- **FutureFoodS 2026 ulusal bilgilendirme semineri.** Çağrıya başvurmayı planlayan araştırmacılar ve diğer ilgili paydaşlar için Türkçe çevrim içi seminer **11 Aralık 2026, 10.00–12.00 (Türkiye saati)**. Ulusal ve uluslararası başvuru süreçleri anlatılacak. Katılım için kayıt gerekiyor. [Program ve kayıt](https://ufukavrupa.org.tr/tr/haberler/futurefoods-2026-cagrisi-ulusal-bilgilendirme-semineri-11-aralik-2026-cevrim-ici)
 - **IHI 14 ve 15 bilgi günleri.** Gelecek çağrılarla ilgilenen sağlık araştırma kuruluşları ve sanayi ortakları için çevrim içi oturumlar **18–26 Ocak 2027** arasında yapılacak. [Oturum takvimi ve kayıt](https://www.ihi.europa.eu/news-events/events/ihi-call-days-calls-14-15)
 
 ### Davet Gerektiren İkinci Aşamalar
