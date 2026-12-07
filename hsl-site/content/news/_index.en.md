@@ -4,10 +4,11 @@ description: News from Izmir University of Economics about our lab and team.
 ---
 ## Funding Calls And Research Announcements
 
-Last checked: **1 December 2026**
+Last checked: **7 December 2026**
 
 ### Open Calls
 
+- **Horizon Europe Health Cluster partner search.** Researchers and organisations seeking consortia for 2027 topics, including AI-based predictive biomarkers, can send an expression of interest linking their expertise to a topic to the national contact point by **10 December 2026**. [Official notice, form and contact details](https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ve-kanser-misyonu-ortak-arama-duyurusu-3)
 - **TÜBİTAK 2247-A and 2247-D.** For experienced and early-career researchers looking to build or develop a research team. Research experience and other eligibility criteria differ by programme. First-stage applications close **15 December 2026 at 17:30 (Türkiye time)**. [Official call and application link](https://tubitak.gov.tr/tr/duyuru/2247-ulusal-lider-arastirmacilar-programi-ve-2247-d-ulusal-genc-liderler-programi-2026-yili-cagrilari-acildi)
 - **TÜBİTAK–ARIS 2508.** For joint research teams from Türkiye and Slovenia. The call covers health and information and communication technologies, among other fields. The Türkiye submission deadline is **21 December 2026 at 23:59**, and e-signatures are due **28 December 2026 at 23:59** (Türkiye time). [Official call and application link](https://tubitak.gov.tr/tr/duyuru/2508-tubitak-slovenya-arastirma-ve-yenilik-ajansi-aris-ikili-birligi-programi-2026-yili-cagrisi-acildi)
 - **TÜBİTAK 2244 Industrial PhD Programme.** For doctoral training projects run jointly by universities and industry partners. Applications close **22 December 2026**. [Official call and application link](https://tubitak.gov.tr/tr/duyuru/2244-sanayi-doktora-programi-2026-yili-cagrisi-acildi-0)
@@ -22,15 +23,14 @@ Last checked: **1 December 2026**
 
 - **IUE Scientific Research Projects (BAP).** Eligible IUE researchers submit their internal funding application form to the Project Development and Technology Transfer Office. [IUE BAP and TTO information](https://ieutto.izmirekonomi.edu.tr/sss/)
 - **Faculty of Engineering FENG 497.** For students enrolled in the Fall 2026–2027 course, reports are due **8 January 2027** and presentations take place on **15 January 2027**. [IUE project calendar](https://fecs.ieu.edu.tr/tr/feng-497-graduation-project)
-- **TÜBİTAK 2209-A and 2209-B institutional e-signatures.** The institutional e-signature period for submitted student project applications is **26 November–3 December 2026**. [Updated 2209-A schedule](https://tubitak.gov.tr/tr/burslar/lisans-onlisans/destek-programlari/2209-universite-ogrencileri-arastirma-projeleri-destekleme-programi) · [Updated 2209-B schedule](https://tubitak.gov.tr/tr/burslar/lisans-onlisans/destek-programlari/2209-b-universite-ogrencileri-sanayiye-yonelik-arastirma-projeleri-destegi-programi)
+- **IUE Library Clarivate webinars.** Online sessions in Turkish for researchers cover Web of Science, research strategy and ProQuest resources on **14, 15, 17, 22 and 23 December 2026**. Each session has its own registration link. [Programme and registration](https://kutuphane.ieu.edu.tr/tr/announcements/type/read/id/13940)
 
 ### Events
 
-- **BRIDGE healthcare technology webinar.** A public online session on regulatory sandboxes for researchers, technology developers and health stakeholders takes place on **3 December 2026 from 11:30 to 13:00 (Türkiye time)**. [Programme and registration](https://bridge-ihi.eu/event/bridge-stakeholder-forum-demystifying-regulatory-sandboxes-in-healthcare/)
-- **EP PerMed Information Day.** An online session for research teams interested in the cell and gene therapy call takes place on **3 December 2026 from 17:00 to 19:00 (Türkiye time)**. [Programme and registration](https://www.eppermed.eu/funding-projects/calls/jtc2027/)
-- **IHI project impact masterclass.** An online session on long-term impact and sustainability for health research teams and project managers takes place on **3 December 2026 from 17:00 to 18:30 (Türkiye time)**. [Programme and registration](https://www.ihi.europa.eu/news-events/events/masterclass-projects-impact-smarter-strategies-long-term-impact)
 - **NanoDiagNCD matchmaking event.** A free online event for researchers, companies and other stakeholders building a call consortium takes place on **10 December 2026 from 11:30 to 13:30 (Türkiye time)**. [Programme and registration](https://era4health.eu/news/blogdetail.php?id=147)
 - **FutureFoodS 2026 national information seminar.** An online seminar in Turkish for researchers and other stakeholders planning to apply takes place on **11 December 2026 from 10:00 to 12:00 (Türkiye time)**. It covers the national and international application procedures. Registration is required. [Programme and registration](https://ufukavrupa.org.tr/tr/haberler/futurefoods-2026-cagrisi-ulusal-bilgilendirme-semineri-11-aralik-2026-cevrim-ici)
+- **NanoDiagNCD national information day.** An online session for Türkiye-based teams planning a joint R&D proposal takes place on **17 December 2026 at 14:30 (Türkiye time)**. It covers the national and international application procedures. Registration is required. [Programme and registration](https://ufukavrupa.org.tr/tr/haberler/era4health-ortakligi-2027-yili-bulasici-olmayan-hastaliklarin-tespitinin-ve-klinik)
+- **Health Cluster proposal writing training.** An online session for researchers preparing applications to the 2027 calls takes place on **14 January 2027 from 16:00 to 18:30 (Türkiye time)**. It covers the proposal sections and clinical study template. [Programme and registration](https://www.healthncp.net/news-events/hnn30-webinar-crafting-strong-horizon-europe-cluster-health-proposal)
 - **IHI Call Days for calls 14 and 15.** Online sessions for health research organisations and industry partners interested in the upcoming calls take place on **18–26 January 2027**. [Session schedule and registration](https://www.ihi.europa.eu/news-events/events/ihi-call-days-calls-14-15)
 
 ### Invitation-Only Second Stages
