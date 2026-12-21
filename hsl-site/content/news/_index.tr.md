@@ -5,7 +5,7 @@ description: İzmir Ekonomi Üniversitesi’nden laboratuvarımız ve ekibimizle
 ---
 ## Proje Çağrıları Ve Araştırma Duyuruları
 
-Son kontrol: **15 Aralık 2026**
+Son kontrol: **21 Aralık 2026**
 
 ### Açık Çağrılar
 
@@ -20,15 +20,28 @@ Son kontrol: **15 Aralık 2026**
 - **Ufuk Avrupa 2027 Sağlık Kümesi.** Yapay zekâ ile öngörücü biyobelirteçler ve nörodejeneratif hastalıklara yönelik klinik araştırmalar, duyurulan konular arasında. HaDEA duyurusuna göre ilk başvuru tarihi **17 Şubat 2027, 17.00 Brüksel saati**. Başvurmadan önce konu sayfasındaki takvimi kontrol edin. [HaDEA duyurusu ve konu bağlantıları](https://hadea.ec.europa.eu/news/2027-horizon-europe-health-calls-are-open-proposals-2026-10-29_en)
 - **TÜBİTAK 2232-A ve 2232-B.** Yurt dışında çalışma deneyimi bulunan, Türkiye’ye gelerek araştırmalarını sürdürecek ve çağrının ikamet ile deneyim koşullarını sağlayan araştırmacılar için. 2232-B, 40 yaş altındaki genç araştırmacılara yönelik. Son başvuru **22 Şubat 2027**. [Resmî çağrı, program koşulları ve başvuru bağlantısı](https://tubitak.gov.tr/tr/duyuru/2232-uluslararasi-lider-arastirmacilar-programi-ve-2232-b-uluslararasi-genc-arastirmacilar-programi-2026-yili-cagrilari-acildi)
 
+- **IRA-SME 39. çağrı.** En az iki katılımcı ülkeden şirketlerin birlikte geliştireceği yenilikçi ürün, süreç ve teknik hizmetler için. Türkiye’den en az bir KOBİ zorunlu; bu koşulla üniversiteler ve araştırma kuruluşları da ortak olabilir. Uluslararası son başvuru **31 Mart 2027**, Türkiye başvurusu **7 Nisan 2027, 23.59**, e-imza **14 Nisan 2027, 23.59** (Türkiye saati). [TÜBİTAK çağrısı ve ulusal kurallar](https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi) · [Uluslararası başvuru koşulları](https://www.ira-sme.net/services/current-call/)
+- **MSCA Staff Exchanges 2027.** Araştırma ve yenilik projelerinde uluslararası personel değişimini destekliyor. Akademik ve akademik olmayan kuruluşları birlikte içeren, üç farklı ülkeden en az üç bağımsız kuruluş gerekiyor; en az iki kuruluş farklı AB üyesi veya Ufuk Avrupa asosiye ülkelerde olmalı. Son başvuru **13 Nisan 2027**. [Avrupa Komisyonu duyurusu ve uygunluk](https://marie-sklodowska-curie-actions.ec.europa.eu/whats-new/news/msca-opens-eur95-million-call-for-staff-exchanges) · [Başvuru portalı](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-SE-01-01)
+
+### Yaklaşan Çağrılar
+
+- **BrainHealth 2027 ön duyurusu.** Beyin hastalıklarında erken müdahale ve çoklu veriyle tanı/prognoz üzerine çağrılar **7 Ocak 2027, 16.00 (Türkiye saati)** tarihinde açılacak. Özellikle çağrı 2, EEG/MEG dahil nörofizyolojik verileri davranışsal ve diğer verilerle bütünleştiren uluslararası ekiplere yönelik; beş veri türünün en az dördü ve en az iki beyin hastalığı ele alınmalı. Ön duyurudaki ön başvuru tarihi **9 Mart 2027, 16.00 (Türkiye saati)**. Türkiye’deki ekipler ulusal uygunluk koşullarını da sağlamalı; başvurular henüz açık değil. [TÜBİTAK ön duyurusu](https://ufukavrupa.org.tr/tr/haberler/brainhealth-avrupa-ortakligi-cagrilari-ocak-2027de-basvuruya-acilacak) · [Çağrı 2 kapsamı ve ön takvim](https://www.brainhealth-partnership.eu/calls/jtc2027-call-2-multimodal-stratification/)
+
+### İş Birliği Fırsatları
+
+- **Sağlık Kümesi ve Kanser Misyonu ortak arama.** Cagliari Üniversitesi’nin tat/koku bozuklukları ve yapay zekâ ile öngörücü biyobelirteçler projesi için ilgili uzmanlığı olan KOBİ’ler aranıyor; Touch4IT ise dijital sağlık alanında konsorsiyumlara katılmak istiyor. İlgili akademisyenler, klinisyenler ve araştırma kuruluşları niyet beyanını **23 Aralık 2026** tarihine kadar ncphealth@tubitak.gov.tr adresine iletebilir. [Resmî duyuru, aranan yetkinlikler ve niyet beyanı](https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ve-kanser-misyonu-ortak-arama-duyurusu-4)
+
 ### İEÜ İçi Duyurular
 
 - **İEÜ BAP.** Kurum içi araştırma desteğine uygun İEÜ mensupları, proje başvuru formunu PGTTO’ya iletebilir. Başvuru usulü ve uygunluk koşulları üniversitenin sayfasında. [İEÜ BAP ve PGTTO bilgileri](https://ieutto.izmirekonomi.edu.tr/sss/)
 - **Mühendislik Fakültesi FENG 497.** 2026–2027 güz döneminde dersi alan öğrenciler için rapor teslimi **8 Ocak 2027**, sunumlar **15 Ocak 2027**. [İEÜ proje takvimi](https://fecs.ieu.edu.tr/tr/feng-497-graduation-project)
-- **İEÜ Kütüphanesi Clarivate eğitimleri.** Araştırmacılar için ProQuest ve Web of Science/InCites kaynakları üzerine Türkçe çevrim içi oturumlar **17, 22 ve 23 Aralık 2026** tarihlerinde düzenlenecek. Her oturum için ayrı kayıt bağlantısı bulunuyor. [Program ve kayıt](https://kutuphane.ieu.edu.tr/tr/announcements/type/read/id/13940)
+- **İEÜ Kütüphanesi Clarivate eğitimleri.** Araştırmacılar için ProQuest ve Web of Science/InCites kaynakları üzerine Türkçe çevrim içi oturumlar **22 Aralık 2026, 12.00** ve **23 Aralık 2026, 14.00** (Türkiye saati) yapılacak. Her oturum için ayrı kayıt bağlantısı bulunuyor. [Program ve kayıt](https://kutuphane.ieu.edu.tr/tr/announcements/type/read/id/13940)
+
+- **İEÜ Ufuk Avrupa Bilgi Günü ve Ağ Kurma Etkinliği.** İzmir ve çevresindeki araştırma ve yenilik paydaşlarına açık yüz yüze etkinlik **7 Ocak 2027, 09.30–15.45 (Türkiye saati)** tarihinde İzmir Ekonomi Üniversitesi’nde yapılacak. 2027 çağrılarına hazırlık ve proje ortaklıkları ele alınacak. Katılım ücretsiz, etkinlik dili İngilizce; ön kayıt ve e-posta ile katılım onayı gerekiyor. [Program ve ön kayıt](https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-bilgi-gunu-ve-ag-kurma-etkinligi-7-ocak-2027-izmir-ekonomi-universitesi)
 
 ### Etkinlikler
 
-- **NanoDiagNCD ulusal bilgi günü.** Çağrıya ortak Ar-Ge projesi sunmayı planlayan Türkiye’deki ekipler için çevrim içi oturum **17 Aralık 2026, 14.30 (Türkiye saati)**. Ulusal ve uluslararası başvuru süreçleri anlatılacak. Kayıt gerekiyor. [Program ve kayıt](https://ufukavrupa.org.tr/tr/haberler/era4health-ortakligi-2027-yili-bulasici-olmayan-hastaliklarin-tespitinin-ve-klinik)
+- **IRA-SME 39. çağrı bilgi günü.** KOBİ’ler ve üniversite–sanayi proje ortakları için çevrim içi bilgilendirme **23 Aralık 2026, 14.00 (Türkiye saati)** tarihinde yapılacak. Kayıt gerekiyor. [Resmî duyuru ve kayıt](https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi)
 - **Sağlık Kümesi proje önerisi hazırlama eğitimi.** 2027 çağrılarına başvurmayı planlayan araştırmacılar için çevrim içi eğitim **14 Ocak 2027, 16.00–18.30 (Türkiye saati)**. Proje önerisinin bölümleri ve klinik araştırma şablonu ele alınacak. [Program ve kayıt](https://www.healthncp.net/news-events/hnn30-webinar-crafting-strong-horizon-europe-cluster-health-proposal)
 - **IHI 14 ve 15 bilgi günleri.** Gelecek çağrılarla ilgilenen sağlık araştırma kuruluşları ve sanayi ortakları için çevrim içi oturumlar **18–26 Ocak 2027** arasında yapılacak. [Oturum takvimi ve kayıt](https://www.ihi.europa.eu/news-events/events/ihi-call-days-calls-14-15)
 

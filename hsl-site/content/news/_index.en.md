@@ -4,7 +4,7 @@ description: News from Izmir University of Economics about our lab and team.
 ---
 ## Funding Calls And Research Announcements
 
-Last checked: **15 December 2026**
+Last checked: **21 December 2026**
 
 ### Open Calls
 
@@ -19,15 +19,28 @@ Last checked: **15 December 2026**
 - **Horizon Europe 2027 Health Cluster.** Published topics include AI-based predictive biomarkers and clinical trials for neurodegenerative diseases. HaDEA lists **17 February 2027 at 17:00 Brussels time** as the first submission deadline. Check the schedule on the specific topic page before applying. [HaDEA notice and topic links](https://hadea.ec.europa.eu/news/2027-horizon-europe-health-calls-are-open-proposals-2026-10-29_en)
 - **TÜBİTAK 2232-A and 2232-B.** For researchers with overseas work experience who will move to Türkiye to continue their research and meet the call’s residence and experience requirements. The 2232-B programme is for researchers under 40. Applications close **22 February 2027**. [Official call, programme rules and application link](https://tubitak.gov.tr/tr/duyuru/2232-uluslararasi-lider-arastirmacilar-programi-ve-2232-b-uluslararasi-genc-arastirmacilar-programi-2026-yili-cagrilari-acildi)
 
+- **IRA-SME 39th call.** For companies from at least two participating countries jointly developing innovative products, processes or technical services. At least one Türkiye-based SME is required; universities and research organisations may participate alongside it. International applications close **31 March 2027**. Türkiye submissions are due **7 April 2027 at 23:59** and e-signatures **14 April 2027 at 23:59** (Türkiye time). [TÜBİTAK call and national rules](https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi) · [International application requirements](https://www.ira-sme.net/services/current-call/)
+- **MSCA Staff Exchanges 2027.** Supports international staff exchanges within research and innovation projects. Consortia must include academic and non-academic organisations and at least three independent entities from three countries; at least two must be in different EU Member States or Horizon Europe Associated Countries. Applications close **13 April 2027**. [European Commission announcement and eligibility](https://marie-sklodowska-curie-actions.ec.europa.eu/whats-new/news/msca-opens-eur95-million-call-for-staff-exchanges) · [Submission portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-SE-01-01)
+
+### Upcoming Calls
+
+- **BrainHealth 2027 pre-announcement.** Calls on early interventions and multimodal diagnosis/prognosis in brain disorders will open **7 January 2027 at 16:00 (Türkiye time)**. Call 2 is particularly relevant to international teams integrating neurophysiological data, including EEG/MEG, with behavioural and other data: at least four of five data types and at least two brain disorders must be covered. The preliminary pre-proposal deadline is **9 March 2027 at 16:00 (Türkiye time)**. Türkiye-based teams must also meet national eligibility rules; applications are not yet open. [TÜBİTAK pre-announcement](https://ufukavrupa.org.tr/tr/haberler/brainhealth-avrupa-ortakligi-cagrilari-ocak-2027de-basvuruya-acilacak) · [Call 2 scope and preliminary timeline](https://www.brainhealth-partnership.eu/calls/jtc2027-call-2-multimodal-stratification/)
+
+### Collaboration Opportunities
+
+- **Health Cluster and Cancer Mission partner search.** The University of Cagliari seeks SMEs with relevant expertise for a project on taste/smell disorders and AI-based predictive biomarkers; Touch4IT is offering digital health expertise to consortia. Interested academics, clinicians and research organisations may send an expression of interest to ncphealth@tubitak.gov.tr by **23 December 2026**. [Official notice, requested expertise and expression-of-interest form](https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ve-kanser-misyonu-ortak-arama-duyurusu-4)
+
 ### IUE Announcements
 
 - **IUE Scientific Research Projects (BAP).** Eligible IUE researchers submit their internal funding application form to the Project Development and Technology Transfer Office. [IUE BAP and TTO information](https://ieutto.izmirekonomi.edu.tr/sss/)
 - **Faculty of Engineering FENG 497.** For students enrolled in the Fall 2026–2027 course, reports are due **8 January 2027** and presentations take place on **15 January 2027**. [IUE project calendar](https://fecs.ieu.edu.tr/tr/feng-497-graduation-project)
-- **IUE Library Clarivate webinars.** Online sessions in Turkish for researchers cover ProQuest and Web of Science/InCites resources on **17, 22 and 23 December 2026**. Each session has its own registration link. [Programme and registration](https://kutuphane.ieu.edu.tr/tr/announcements/type/read/id/13940)
+- **IUE Library Clarivate webinars.** Online sessions in Turkish for researchers cover ProQuest and Web of Science/InCites resources on **22 December 2026 at 12:00** and **23 December 2026 at 14:00** (Türkiye time). Each session has its own registration link. [Programme and registration](https://kutuphane.ieu.edu.tr/tr/announcements/type/read/id/13940)
+
+- **IUE Horizon Europe Information and Networking Day.** An in-person event for research and innovation stakeholders in and around İzmir takes place at Izmir University of Economics on **7 January 2027, 09:30–15:45 (Türkiye time)**. It covers preparation for the 2027 calls and project partnerships. Attendance is free and the event language is English; advance registration and attendance confirmation by email are required. [Programme and registration](https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-bilgi-gunu-ve-ag-kurma-etkinligi-7-ocak-2027-izmir-ekonomi-universitesi)
 
 ### Events
 
-- **NanoDiagNCD national information day.** An online session for Türkiye-based teams planning a joint R&D proposal takes place on **17 December 2026 at 14:30 (Türkiye time)**. It covers the national and international application procedures. Registration is required. [Programme and registration](https://ufukavrupa.org.tr/tr/haberler/era4health-ortakligi-2027-yili-bulasici-olmayan-hastaliklarin-tespitinin-ve-klinik)
+- **IRA-SME 39th call information session.** An online briefing for SMEs and university–industry project partners takes place on **23 December 2026 at 14:00 (Türkiye time)**. Registration is required. [Official notice and registration](https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi)
 - **Health Cluster proposal writing training.** An online session for researchers preparing applications to the 2027 calls takes place on **14 January 2027 from 16:00 to 18:30 (Türkiye time)**. It covers the proposal sections and clinical study template. [Programme and registration](https://www.healthncp.net/news-events/hnn30-webinar-crafting-strong-horizon-europe-cluster-health-proposal)
 - **IHI Call Days for calls 14 and 15.** Online sessions for health research organisations and industry partners interested in the upcoming calls take place on **18–26 January 2027**. [Session schedule and registration](https://www.ihi.europa.eu/news-events/events/ihi-call-days-calls-14-15)
 
