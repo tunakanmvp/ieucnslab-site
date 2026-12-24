@@ -29,6 +29,21 @@
   summary_tr: "EEG, deri iletkenliği (GSR), göz takibi ve yüz ifadesi verilerini anketlerle birlikte, eşzamanlı olarak toplayıp analiz edebilen ortak bir araştırma altyapısı kurmayı amaçlayan proje. Altyapı; duygu, dikkat, güven ve karar verme gibi süreçlerin müzik, koku ve tat algısı, nöropazarlama ve tüketici davranışı gibi farklı alanlarda incelenmesine ve lisansüstü tez çalışmalarına hizmet edecek. Proje, İEÜ BAP Komisyonu tarafından 2026'da desteklenmeye uygun bulundu."
   summary_en: "A project to build a shared research infrastructure that records and analyses EEG, skin conductance (GSR), eye tracking and facial expression data simultaneously, together with questionnaires. The infrastructure will support the study of emotion, attention, trust and decision-making across areas such as music, smell and taste perception, neuromarketing and consumer behaviour, as well as graduate theses. The project was approved for funding by the IEU BAP Commission in 2026."
 
+- id: tuseb-2026-b2-1555
+  funder_tr: "Türkiye Sağlık Enstitüleri Başkanlığı (TÜSEB)"
+  funder_en: "Health Institutes of Türkiye (TÜSEB)"
+  program_tr: "B Grubu Ar-Ge Proje Destek Programı"
+  program_en: "Group B R&D Project Support Programme"
+  number: "2026-B2-1555"
+  title_tr: "Gerçek Zamanlı Fonksiyonel Beyin Görüntüleme için Gömülü Yapay Öğrenme (TinyML) Entegre Edilmiş Giyilebilir fNIRS Cihazı"
+  title_en: "A Wearable fNIRS Device with Integrated Embedded Machine Learning (TinyML) for Real-Time Functional Brain Imaging"
+  years: "2026–"
+  pi: "Prof. Dr. Aydın Akan"
+  team: ""
+  status: "ongoing"
+  summary_tr: "Tüm başı kaplayan, giyilebilir bir fNIRS cihazı ve cihazın üzerinde çalışan gömülü yapay öğrenme (TinyML) yöntemleri geliştirmeyi amaçlayan proje. Hedef, sinyal kalitesinin denetimini kayıt sırasında yapabilen, gerçek zamanlı çalışan bir beyin görüntüleme sistemi. Proje, TÜSEB 2026-B2 çağrısında desteklenmeye uygun bulundu."
+  summary_en: "A project to develop a wearable, whole-head fNIRS device together with embedded machine learning (TinyML) methods running on the device itself. The goal is a real-time brain imaging system that checks signal quality during recording. The project was approved for funding in the TÜSEB 2026-B2 call."
+
 - id: tubitak-2209a-2026
   funder_tr: "TÜBİTAK"
   funder_en: "TÜBİTAK (Scientific and Technological Research Council of Türkiye)"
