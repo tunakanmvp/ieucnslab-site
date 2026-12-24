@@ -39,7 +39,7 @@
   title_en: "A Wearable fNIRS Device with Integrated Embedded Machine Learning (TinyML) for Real-Time Functional Brain Imaging"
   years: "2026–"
   pi: "Prof. Dr. Aydın Akan"
-  team: ""
+  team: "Uğur Emin Baynal, Berkay İlber Tunakan"
   status: "ongoing"
   summary_tr: "Tüm başı kaplayan, giyilebilir bir fNIRS cihazı ve cihazın üzerinde çalışan gömülü yapay öğrenme (TinyML) yöntemleri geliştirmeyi amaçlayan proje. Hedef, sinyal kalitesinin denetimini kayıt sırasında yapabilen, gerçek zamanlı çalışan bir beyin görüntüleme sistemi. Proje, TÜSEB 2026-B2 çağrısında desteklenmeye uygun bulundu."
   summary_en: "A project to develop a wearable, whole-head fNIRS device together with embedded machine learning (TinyML) methods running on the device itself. The goal is a real-time brain imaging system that checks signal quality during recording. The project was approved for funding in the TÜSEB 2026-B2 call."
