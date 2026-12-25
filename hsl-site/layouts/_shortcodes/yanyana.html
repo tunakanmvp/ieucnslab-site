@@ -1,0 +1,13 @@
+{{- /* Side-by-side images. One per line: dosya.jpg | alt metin | altyazı (altyazı isteğe bağlı).
+       Bare file names resolve like the image render hook: /images/blog/<post>/ */ -}}
+{{- $post := replaceRE `^\d{4}-\d{2}-\d{2}-` "" .Page.File.ContentBaseName -}}
+<div class="fig-pair">
+{{- range split (strings.TrimSpace .Inner) "\n" }}{{ with strings.TrimSpace . }}
+  {{- $p := split . "|" -}}
+  {{- $src := index $p 0 | strings.TrimSpace -}}
+  {{- if not (or (strings.HasPrefix $src "/") (strings.Contains $src "://")) }}{{ $src = printf "/images/blog/%s/%s" $post $src }}{{ end -}}
+  {{- if or (strings.Contains $src "://") (os.FileExists (printf "static%s" $src)) }}
+  <figure class="blog-figure"><img src="{{ $src | relURL }}" alt="{{ index $p 1 | strings.TrimSpace }}" loading="lazy">{{ if gt (len $p) 2 }}<figcaption>{{ index $p 2 | strings.TrimSpace }}</figcaption>{{ end }}</figure>
+  {{- end }}
+{{- end }}{{ end }}
+</div>

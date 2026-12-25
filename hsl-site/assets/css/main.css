@@ -576,3 +576,8 @@ body:has(.bg-stage) { background-image: none; }
 .people-fold > summary > .people-fold-title { margin: 0; padding: 0; border: 0; font-size: var(--step-1); }
 .people-fold > summary:hover .people-fold-title { color: var(--accent-ink); }
 .people-fold[open] > .people { padding-bottom: 1.5rem; }
+/* Side-by-side images: {{< yanyana >}} */
+.fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin: 2rem 0; clear: both; }
+.fig-pair .blog-figure { margin: 0; }
+.fig-pair img { width: 100%; }
+@media (max-width: 560px) { .fig-pair { grid-template-columns: 1fr; } }
