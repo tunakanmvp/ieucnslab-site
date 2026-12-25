@@ -548,7 +548,7 @@ body:has(.bg-stage) { background-image: none; }
 /* Blog image sizes: ![alt](x.jpg#genis "caption") / #yan / #kucuk */
 .post .prose h2 { clear: both; }
 .blog-figure img { border-radius: 14px; }
-.fig-genis { width: min(66rem, calc(100vw - 2 * var(--gutter))); max-width: none; margin: 2.25rem 0; }
+.fig-genis { width: 100%; max-width: 100%; margin: 2.25rem 0; }
 .fig-genis img { width: 100%; }
 .fig-kucuk { max-width: 26rem; margin-inline: auto; }
 .fig-yan { float: right; width: 46%; margin: .35rem 0 1rem 1.75rem; }
