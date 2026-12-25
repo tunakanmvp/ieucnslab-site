@@ -581,3 +581,4 @@ body:has(.bg-stage) { background-image: none; }
 .fig-pair .blog-figure { margin: 0; }
 .fig-pair img { width: 100%; }
 @media (max-width: 560px) { .fig-pair { grid-template-columns: 1fr; } }
+.prose a { overflow-wrap: anywhere; }
